@@ -1,0 +1,14 @@
+Cores CSS -------------------------------------
+:root{
+  --bg1:#694091bf;
+  --bg2:#2575fc;
+  --card:#ff
+  ffff22;
+  --glass:#2d0b0b;
+  --accent:#9b6bff;--text:#0f1724;
+}
+    box-sizing: border-box;
+body
+    margin: 0;
+    background: linear-gradient(var(--bg1), var(--bg2));
+    display: flex 
