@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tela de Cadastro</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <div class="brand">
+        <h1>Crie sua conta</h1>
+        <p>Rápido, seguro e elegante.</p>
+      </div>
+
+      <form id="registerForm" novalidate>
+        <div class="grid">
+          <label class="field"><span>Nome</span><input type="text" name="name" required></label>
+          <label class="field"><span>Email</span><input type="email" name="email" required></label>
+          <label class="field"><span>Senha</span><input type="password" name="password" required minlength="8"></label>
+          <label class="field"><span>Confirmar senha</span><input type="password" name="confirmPassword" required minlength="8"></label>
+          <label class="field"><span>Data de nascimento</span><input type="date" name="dob"></label>
+          <label class="field"><span>Telefone</span><input type="tel" name="phone"></label>
+        </div>
+
+        <label class="terms"><input type="checkbox" name="terms" required> Aceito os termos de uso</label>
+
+        <button type="submit" class="btn">Criar Conta</button>
+        <div id="formMessage" class="message" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

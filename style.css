@@ -8,7 +8,9 @@ Cores CSS -------------------------------------
   --accent:#9b6bff;--text:#0f1724;
 }
     box-sizing: border-box;
-body
+body {
     margin: 0;
     background: linear-gradient(var(--bg1), var(--bg2));
     display: flex 
+}
+    
